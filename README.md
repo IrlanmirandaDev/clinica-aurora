@@ -4,6 +4,10 @@ Landing page de uma clínica odontológica fictícia, feita com React e Vite. Re
 
 **No ar:** https://aurora-odontologia.netlify.app/ · O sistema de agendamentos da mesma clínica: [demonstração](https://painel-aurora-j5mq.onrender.com/) e [código](https://github.com/IrlanmirandaDev/painel-aurora).
 
+![Início da página no computador: título, botão de agendar avaliação e foto do atendimento](docs/capturas/inicio.png)
+
+<img src="docs/capturas/celular.png" width="300" alt="Início da página no celular">
+
 ```
 npm install
 npm run dev      # desenvolvimento
